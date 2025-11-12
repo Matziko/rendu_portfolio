@@ -1,0 +1,105 @@
+:root {
+    --primary: #ffffff;
+    --secondary: #1d1d1d;
+}
+
+header {
+    background-color: var(--secondary);
+    gap: 94px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter";
+}
+
+/* classes couleurs pret pour les attributes sans requis d'autre css */
+.primary {
+    color: var(--primary);
+}
+
+.secondary {
+    color: var(--secondary);
+}
+
+/* classes pret pour les div qui n'ont pas besoin d'un changement speciale */
+.flex {
+    display: flex;
+}
+.align {
+    align-items: center;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.nostyle {
+    text-decoration: none;
+    list-style: none;
+}
+
+.hero:not(#devis) {
+    color: var(--primary);
+}
+
+#devis {
+    color: var(--secondary);
+    text-decoration: none;
+    background-color: var(--primary);
+    padding: 15px 45px;
+    display: inline-flex;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.top-left {
+    gap: 30px;
+    font-weight: 300;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.left-header:not(#devis) {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: var(--primary);
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: 600;
+    margin: 0;
+}
+
+header h3 {
+    font-weight: 500;
+}
+
+p {
+    font-size: 12px;
+}
+
+.titres {
+    justify-self: center;
+}
